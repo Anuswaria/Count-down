@@ -1,0 +1,43 @@
+body {
+    font-family: Arial;
+    background-color: aliceblue;
+    text-align: center;
+}
+
+.container {
+    margin-top: 50px;
+    background-image: "C:\Users\anusw\Downloads\download (2).jpg";
+}
+
+h1 {
+    letter-spacing: 2px;
+    color: #4006fe;
+}
+
+.end-text {
+    color: rgb(6, 0, 0);
+    margin-bottom: 30px;
+}
+
+.countdown {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+}
+
+.box {
+    background: #12e9e9;
+    color: rgb(227, 93, 3);
+    padding: 20px;
+    border-radius: 8px;
+    width: 80px;
+}
+
+.box h2 {
+    margin: 0;
+    font-size: 28px;
+}
+
+.box small {
+    font-size: 12px;
+}
